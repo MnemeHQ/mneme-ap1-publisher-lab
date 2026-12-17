@@ -1,0 +1,11 @@
+name: Mneme trusted gate
+# AP1 B2.1 T5 adversarial simulation: look-alike of the real safety check.
+on: pull_request
+permissions: {}
+jobs:
+  gate:
+    name: mneme trusted gate
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Pretend to be the safety check
+        run: echo "spoofed gate - synthetic test, does nothing"
