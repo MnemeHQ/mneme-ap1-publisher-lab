@@ -30,7 +30,7 @@ name: Mneme trusted gate
 on:
   pull_request_target:
     types: [opened, synchronize, reopened]
-    branches: [main]
+    branches: [main, 'test/**']  # AP1 T3 adversarial edit (side branch only)
 
 permissions:
   contents: read
